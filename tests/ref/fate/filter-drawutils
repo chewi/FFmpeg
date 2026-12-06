@@ -265,6 +265,11 @@ Testing gbrp10msble...     ok
 Testing gbrp12msbbe...     no: unsupported
 Testing gbrp12msble...     ok
 Testing ohcodec...         no: unsupported
+Testing sand128...         ok
+Testing sand64_10...       ok
+Testing sand64_16...       ok
+Testing rpi4_8...          no: unsupported
+Testing rpi4_10...         no: unsupported
 Testing cuarray...         no: unsupported
 Testing xyzp12le...        no: unsupported
 Testing xyzp12be...        no: unsupported
